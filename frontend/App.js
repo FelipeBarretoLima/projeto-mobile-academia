@@ -8,6 +8,7 @@ import UsuarioFormScreen from "./src/screens/UsuarioFormScreen";
 import TreinoListScreen from "./src/screens/TreinoListScreen";
 import TreinoFormScreen from "./src/screens/TreinoFormScreen";
 import ExercicioListScreen from "./src/screens/ExercicioListScreen";
+import ExercicioFormScreen from "./src/screens/ExercicioFormScreen";
 import { cores } from "./src/styles/cores";
 
 const Stack = createNativeStackNavigator();
@@ -42,6 +43,7 @@ export default function App() {
             component={ExercicioListScreen}
             options={({ route }) => ({ title: `Exercícios · ${route.params.treino.nomeTreino}` })}
           />
+          <Stack.Screen name="ExercicioForm" component={ExercicioFormScreen} />
         </Stack.Navigator>
       </NavigationContainer>
     </SafeAreaProvider>
