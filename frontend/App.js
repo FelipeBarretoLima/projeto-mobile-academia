@@ -2,10 +2,11 @@ import { NavigationContainer } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { StatusBar } from "expo-status-bar";
-import TreinoListScreen from "./src/screens/TreinoListScreen";
 
 import UsuarioListScreen from "./src/screens/UsuarioListScreen";
 import UsuarioFormScreen from "./src/screens/UsuarioFormScreen";
+import TreinoListScreen from "./src/screens/TreinoListScreen";
+import TreinoFormScreen from "./src/screens/TreinoFormScreen";
 import { cores } from "./src/styles/cores";
 
 const Stack = createNativeStackNavigator();
@@ -34,6 +35,7 @@ export default function App() {
             component={TreinoListScreen}
             options={({ route }) => ({ title: `Treinos · ${route.params.usuario.nome}` })}
           />
+          <Stack.Screen name="TreinoForm" component={TreinoFormScreen} />
         </Stack.Navigator>
       </NavigationContainer>
     </SafeAreaProvider>
