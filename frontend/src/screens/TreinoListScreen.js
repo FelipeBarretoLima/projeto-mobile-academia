@@ -125,6 +125,7 @@ export default function TreinoListScreen({ route, navigation }) {
           renderItem={({ item }) => (
             <TreinoItem
               treino={item}
+              onAbrir={() => navigation.navigate("ExercicioList", { treino: item })}
               onEditar={() =>
                 navigation.navigate("TreinoForm", { usuarioId: usuario.id, treino: item })
               }
